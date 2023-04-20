@@ -1,1 +1,38 @@
 프로그래머스 데이터 엔지니어링 데브코스 1기로 활동하며 정리한 TIL을 정리한 페이지입니다.
+
+
+# 📅 Week 1
+>  기간 : 2023.04.10 월 - 2023.04.14 금
+
+| 일자 | TIL | 분류 | 
+|------|----|-----|
+| 2023-04-10 |  [[프로그래머스-데엔 데브코스 특강] 코딩 인터뷰](https://github.com/HyeM207/TIL/blob/main/Algorithm/%5B%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%EB%8D%B0%EC%97%94%20%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%20%ED%8A%B9%EA%B0%95%5D%20%EC%BD%94%EB%94%A9%20%EC%9D%B8%ED%84%B0%EB%B7%B0.md) | Algorithm |
+|            |  [리스트 연산, 정렬&탐색, 재귀 알고리즘](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%97%B0%EC%82%B0%2C%20%EC%A0%95%EB%A0%AC%26%ED%83%90%EC%83%89%2C%20%EC%9E%AC%EA%B7%80%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md) | Algorithm |
+| 2023-04-11 | [연결리스트](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EC%97%B0%EA%B2%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8.md) | Algorithm |
+| | [양방향 연결 리스트](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EC%96%91%EB%B0%A9%ED%96%A5%20%EC%97%B0%EA%B2%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8.md) |Algorithm |
+| | [스택](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EC%8A%A4%ED%83%9D.md)|Algorithm |
+| 2023-04-12 |  [큐, 환형큐, 우선순위큐](https://github.com/HyeM207/TIL/blob/main/Algorithm/%ED%81%90%2C%20%ED%99%98%ED%98%95%ED%81%90%2C%20%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%ED%81%90.md)| Algorithm |
+| | [트리, 이진트리](https://github.com/HyeM207/TIL/blob/main/Algorithm/%ED%8A%B8%EB%A6%AC%2C%20%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC.md) |Algorithm |
+| | [이진 탐색 트리](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%ED%8A%B8%EB%A6%AC.md) |Algorithm |
+| | [힙](https://github.com/HyeM207/TIL/blob/main/Algorithm/%ED%9E%99.md)  |Algorithm |
+| 2023-04-13 | [(문제풀이) 해시, 그리디, 정렬](https://github.com/HyeM207/TIL/blob/main/Algorithm/(%EB%AC%B8%EC%A0%9C%ED%92%80%EC%9D%B4)%20%ED%95%B4%EC%8B%9C%2C%20%EA%B7%B8%EB%A6%AC%EB%94%94%2C%20%EC%A0%95%EB%A0%AC.md) | Algorithm |
+| 2023-04-14 |  [(문제풀이) 힙, DFS, BFS, DP](https://github.com/HyeM207/TIL/blob/main/Algorithm/(%EB%AC%B8%EC%A0%9C%ED%92%80%EC%9D%B4)%20%ED%9E%99%2C%20DFS%2C%20BFS%2C%20DP.md)| Algorithm |
+
+<br> 
+
+# 📅 Week 2
+>  기간 : 2023.04.17 월 - 2023.04.21 금
+
+| 일자 | TIL |  분류 | 
+|------|----|----| 
+| 2023-04-17 | [HTML 기초](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/HTML%20%EA%B8%B0%EC%B4%88.md) | HTML,WEB |
+| | [HTML 콘텐츠](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/HTML%20%EC%BD%98%ED%85%90%EC%B8%A0.md) | HTML,WEB |
+| | [HTML Form](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/HTML%20Form.md) | HTML,WEB |
+| 2023-04-18 | [WEB과 HTTP](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/WEB%EA%B3%BC%20HTTP.md) | HTML,WEB |
+| | [웹크롤링, 웹스크랩핑](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/%EC%9B%B9%ED%81%AC%EB%A1%A4%EB%A7%81%2C%20%EC%9B%B9%EC%8A%A4%ED%81%AC%EB%9E%A9%ED%95%91.md)  | HTML,WEB |
+| 2023-04-19 | [BeautifulSoup 기초 실습](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/BeautifulSoup%20%EA%B8%B0%EC%B4%88%20%EC%8B%A4%EC%8A%B5.ipynb)  | HTML,WEB |
+| | [BeautifulSoup 다루기](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/BeautifulSoup%20%EB%8B%A4%EB%A3%A8%EA%B8%B0.md)  | HTML,WEB |
+| 2023-04-20 | [Selenium 실습](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Selenium%20%EC%8B%A4%EC%8A%B5.ipynb)  | HTML,WEB |
+| | [Selenium 다루기](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Selenium%20%EB%8B%A4%EB%A3%A8%EA%B8%B0.md)  |HTML,WEB |
+|  | [[프로그래머스 데엔 데브코스] 좋은 코드 작성하기](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4%20%EB%8D%B0%EC%97%94%20%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20%EC%A2%8B%EC%9D%80%20%EC%BD%94%EB%93%9C%20%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0.md) | Seminar |
+|2023-04-21 | | 
