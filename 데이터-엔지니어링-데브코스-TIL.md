@@ -36,3 +36,23 @@
 | | [Selenium 다루기](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Selenium%20%EB%8B%A4%EB%A3%A8%EA%B8%B0.md)  |HTML,WEB |
 |  | [[프로그래머스 데엔 데브코스] 좋은 코드 작성하기](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4%20%EB%8D%B0%EC%97%94%20%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20%EC%A2%8B%EC%9D%80%20%EC%BD%94%EB%93%9C%20%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0.md) | Seminar |
 |2023-04-21 | | 
+
+<br>
+
+# 📅 Week 3
+>  기간 : 2023.04.24 월 - 2023.04.28 금
+|------|----|----|   
+| 2023-04-24 | [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)  | Django |  
+| | [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  | Django  |
+
+<br>
+
+## ✅ TIL[2023-04-24]
+### 데브코스 
+- [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)
+- [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  
+
+
+### 추가 진행 
+- [[Python] 에러 클래스의 메세지를 Slack chat으로 보내기](https://hyem207.tistory.com/81)
+- [[Docker] Python 크롤러 프로젝트 Docker image로 EC2로 배포하기](https://hyem207.tistory.com/82)
