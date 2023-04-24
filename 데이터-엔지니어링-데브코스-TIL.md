@@ -50,11 +50,10 @@
 <br>
 
 ## ✅ TIL[2023-04-24]
-### 데브코스 
+1. 데브코스 
 - [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)
 - [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  
 
-
-### 추가 진행 
+2. 추가 진행 
 - [[Python] 에러 클래스의 메세지를 Slack chat으로 보내기](https://hyem207.tistory.com/81)
 - [[Docker] Python 크롤러 프로젝트 Docker image로 EC2로 배포하기](https://hyem207.tistory.com/82)
