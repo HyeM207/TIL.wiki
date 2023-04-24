@@ -41,6 +41,7 @@
 
 # 📅 Week 3
 >  기간 : 2023.04.24 월 - 2023.04.28 금
+
 |------|----|----|   
 | 2023-04-24 | [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)  | Django |  
 | | [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  | Django  |
