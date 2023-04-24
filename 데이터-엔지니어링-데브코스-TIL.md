@@ -4,7 +4,7 @@
 # 📅 Week 1
 >  기간 : 2023.04.10 월 - 2023.04.14 금
 
-| 일자 | TIL | 분류 | 
+| 일자 | TIL | 분류 |   
 |------|----|-----|
 | 2023-04-10 |  [[프로그래머스-데엔 데브코스 특강] 코딩 인터뷰](https://github.com/HyeM207/TIL/blob/main/Algorithm/%5B%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%EB%8D%B0%EC%97%94%20%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%20%ED%8A%B9%EA%B0%95%5D%20%EC%BD%94%EB%94%A9%20%EC%9D%B8%ED%84%B0%EB%B7%B0.md) | Algorithm |
 |            |  [리스트 연산, 정렬&탐색, 재귀 알고리즘](https://github.com/HyeM207/TIL/blob/main/Algorithm/%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%97%B0%EC%82%B0%2C%20%EC%A0%95%EB%A0%AC%26%ED%83%90%EC%83%89%2C%20%EC%9E%AC%EA%B7%80%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md) | Algorithm |
@@ -35,13 +35,14 @@
 | 2023-04-20 | [Selenium 실습](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Selenium%20%EC%8B%A4%EC%8A%B5.ipynb)  | HTML,WEB |
 | | [Selenium 다루기](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Selenium%20%EB%8B%A4%EB%A3%A8%EA%B8%B0.md)  |HTML,WEB |
 |  | [[프로그래머스 데엔 데브코스] 좋은 코드 작성하기](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4%20%EB%8D%B0%EC%97%94%20%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20%EC%A2%8B%EC%9D%80%20%EC%BD%94%EB%93%9C%20%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0.md) | Seminar |
-|2023-04-21 | | 
+|2023-04-21 | [Seaborn, Wordcloud 실습](https://github.com/HyeM207/TIL/blob/main/HTML%2CWEB/Seaborn%2C%20Wordcloud%20%EC%8B%A4%EC%8A%B5.ipynb) |HTML,WEB | 
 
 <br>
 
 # 📅 Week 3
 >  기간 : 2023.04.24 월 - 2023.04.28 금
 
+| 일자 | TIL |  분류 | 
 |------|----|----|   
 | 2023-04-24 | [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)  | Django |  
 | | [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  | Django  |
