@@ -46,10 +46,13 @@
 |------|----|----|   
 | 2023-04-24 | [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)  | Django |  
 | | [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  | Django  |
-
+| 2023-04-25 | [Django 템플릿, 오류처리, Forms](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%ED%85%9C%ED%94%8C%EB%A6%BF%2C%20%EC%98%A4%EB%A5%98%EC%B2%98%EB%A6%AC%2C%20Forms.md)| Django |
+| | [Admin 페이지 커스터마이징](https://github.com/HyeM207/TIL/commit/2b331ee9bb4478fd6740f0a7cf0558aa6f0afb1e) | Django  | 
 <br>
 
-## ✅ TIL[2023-04-24]
+<details>
+<summary> <h2> ✅ TIL[2023-04-24] </h2> </summary>
+
 1. 데브코스 
 - [Django 기초_설치&Model&Admin](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_%EC%84%A4%EC%B9%98%26Model%26Admin.md)
 - [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  
@@ -57,3 +60,20 @@
 2. 추가 진행 
 - [[Python] 에러 클래스의 메세지를 Slack chat으로 보내기](https://hyem207.tistory.com/81)
 - [[Docker] Python 크롤러 프로젝트 Docker image로 EC2로 배포하기](https://hyem207.tistory.com/82)
+
+</details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-04-25] </h2> </summary>
+
+1. 데브코스 
+- [Django 템플릿, 오류처리, Forms](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%ED%85%9C%ED%94%8C%EB%A6%BF%2C%20%EC%98%A4%EB%A5%98%EC%B2%98%EB%A6%AC%2C%20Forms.md)
+- [Admin 페이지 커스터마이징](https://github.com/HyeM207/TIL/commit/2b331ee9bb4478fd6740f0a7cf0558aa6f0afb1e)
+
+2. 코테 스터디 
+- [[Prg] 뒤에 있는 큰 수 찾기.py](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EB%92%A4%EC%97%90%20%EC%9E%88%EB%8A%94%20%ED%81%B0%20%EC%88%98%20%EC%B0%BE%EA%B8%B0.py)
+- [[Prg] 로또의 최고 순위와 최저 순위.py](https://github.com/HyeM207/Algorithm/blob/main/Implementation/%5BPrg%5D%20%EB%A1%9C%EB%98%90%EC%9D%98%20%EC%B5%9C%EA%B3%A0%20%EC%88%9C%EC%9C%84%EC%99%80%20%EC%B5%9C%EC%A0%80%20%EC%88%9C%EC%9C%84.py)
+
+3. 특강 
+
+</details>
