@@ -48,6 +48,7 @@
 | | [Django 기초_shell](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%EA%B8%B0%EC%B4%88_shell.md)  | Django  |
 | 2023-04-25 | [Django 템플릿, 오류처리, Forms](https://github.com/HyeM207/TIL/blob/main/Django/Django%20%ED%85%9C%ED%94%8C%EB%A6%BF%2C%20%EC%98%A4%EB%A5%98%EC%B2%98%EB%A6%AC%2C%20Forms.md)| Django |
 | | [Admin 페이지 커스터마이징](https://github.com/HyeM207/TIL/commit/2b331ee9bb4478fd6740f0a7cf0558aa6f0afb1e) | Django  | 
+| 2023-04-26 | | Django |
 <br>
 
 <details>
@@ -75,5 +76,15 @@
 - [[Prg] 로또의 최고 순위와 최저 순위.py](https://github.com/HyeM207/Algorithm/blob/main/Implementation/%5BPrg%5D%20%EB%A1%9C%EB%98%90%EC%9D%98%20%EC%B5%9C%EA%B3%A0%20%EC%88%9C%EC%9C%84%EC%99%80%20%EC%B5%9C%EC%A0%80%20%EC%88%9C%EC%9C%84.py)
 
 3. 특강 
+
+</details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-04-26] </h2> </summary>
+
+1. 데브코스
+- [[데브코스] Git ,Github 익히기 (1)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%20%2CGithub%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(1).md)
+
+
 
 </details>
