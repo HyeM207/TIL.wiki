@@ -100,8 +100,8 @@
 - [[데브코스] Git, Github 익히기 (2).md](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(2).md)
 
 2. 코테 스터디 
+- [[Prg] 주차 요금 계산.py](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%EC%A3%BC%EC%B0%A8%20%EC%9A%94%EA%B8%88%20%EA%B3%84%EC%82%B0.py)
 
 
-3. 특강 
 
 </details>
