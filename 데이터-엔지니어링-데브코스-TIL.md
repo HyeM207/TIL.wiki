@@ -50,6 +50,7 @@
 | | [Admin 페이지 커스터마이징](https://github.com/HyeM207/TIL/commit/2b331ee9bb4478fd6740f0a7cf0558aa6f0afb1e) | Django  | 
 | 2023-04-26 | [Django Rest Framework](https://github.com/HyeM207/TIL/blob/main/Django/Django%20Rest%20Framework.md) | Django |
 | | [[데브코스] Git ,Github 익히기 (1)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%20%2CGithub%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(1).md) | Git/Github | 
+| 2023-04-27 | [Django User.md](https://github.com/HyeM207/TIL/blob/main/Django/Django%20User.md) | Django  | 
 <br>
 
 <details>
@@ -87,5 +88,18 @@
 - [[데브코스] Git ,Github 익히기 (1)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%20%2CGithub%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(1).md)
 - [Django Rest Framework](https://github.com/HyeM207/TIL/blob/main/Django/Django%20Rest%20Framework.md)
 
+
+</details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-04-27] </h2> </summary>
+
+1. 데브코스 
+- [Django User.md](https://github.com/HyeM207/TIL/blob/main/Django/Django%20User.md) 
+
+2. 코테 스터디 
+
+
+3. 특강 
 
 </details>
