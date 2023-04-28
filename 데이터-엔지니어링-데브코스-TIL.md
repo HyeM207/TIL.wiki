@@ -51,7 +51,8 @@
 | 2023-04-26 | [Django Rest Framework](https://github.com/HyeM207/TIL/blob/main/Django/Django%20Rest%20Framework.md) | Django |
 | | [[데브코스] Git ,Github 익히기 (1)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%20%2CGithub%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(1).md) | Git/Github | 
 | 2023-04-27 | [Django User.md](https://github.com/HyeM207/TIL/blob/main/Django/Django%20User.md) | Django  | 
-| 2023-04-28 | [[데브코스] Git, Github 익히기 (2).md](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(2).md) | Git/Github | 
+| | [[데브코스] Git, Github 익히기 (2).md](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(2).md) | Git/Github | 
+| 2023-04-28 | | |
 <br>
 
 <details>
@@ -102,6 +103,16 @@
 2. 코테 스터디 
 - [[Prg] 주차 요금 계산.py](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%EC%A3%BC%EC%B0%A8%20%EC%9A%94%EA%B8%88%20%EA%B3%84%EC%82%B0.py)
 
+</details>
 
+<details>
+<summary> <h2> ✅ TIL[2023-04-28] </h2> </summary>
+
+1. 데브코스 
+
+
+2. 코테 스터디 
+- [[Prg] 피로도](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%ED%94%BC%EB%A1%9C%EB%8F%84.py)  
+- [[Prg] 두 큐 합 같게 만들기](https://github.com/HyeM207/Algorithm/blob/main/Deque%2C%20Priority%20Queue/%5BPrg%5D%20%EB%91%90%20%ED%81%90%20%ED%95%A9%20%EA%B0%99%EA%B2%8C%20%EB%A7%8C%EB%93%A4%EA%B8%B0.py)
 
 </details>
