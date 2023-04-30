@@ -52,7 +52,7 @@
 | | [[데브코스] Git ,Github 익히기 (1)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%20%2CGithub%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(1).md) | Git/Github | 
 | 2023-04-27 | [Django User.md](https://github.com/HyeM207/TIL/blob/main/Django/Django%20User.md) | Django  | 
 | | [[데브코스] Git, Github 익히기 (2).md](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(2).md) | Git/Github | 
-| 2023-04-28 | | |
+| 2023-04-28 | [[데브코스] Git, Github 익히기 (3) ](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(3).md) | Git/Github  |
 <br>
 
 <details>
@@ -109,7 +109,7 @@
 <summary> <h2> ✅ TIL[2023-04-28] </h2> </summary>
 
 1. 데브코스 
-
+- [[데브코스] Git, Github 익히기 (3)](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(3).md)
 
 2. 코테 스터디 
 - [[Prg] 피로도](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%ED%94%BC%EB%A1%9C%EB%8F%84.py)  
