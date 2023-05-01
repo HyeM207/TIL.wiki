@@ -128,7 +128,7 @@
 
 1. 데브코스 
 - 팀 프로젝트 주제 회의 진행 (주제 구체화 및 git-guidelines 작성)
-    - [Git Commit Message Conventions](https://github.com/HyeM207/TIL/blob/main/Git/Git%20Commit%20Message%20Conventions.md)
+    - [Git branch Rule](https://github.com/HyeM207/TIL/blob/main/Git/Git%20branch%20Rule.md)
     - [Git Commit Message Format Template](https://github.com/HyeM207/TIL/blob/main/Git/Git%20Commit%20Message%20Format%20Template.md)
 
 </details>
