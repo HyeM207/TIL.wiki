@@ -55,6 +55,11 @@
 | 2023-04-28 | [[데브코스] Git, Github 익히기 (3) ](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20Git%2C%20Github%20%EC%9D%B5%ED%9E%88%EA%B8%B0%20(3).md) | Git/Github  |
 <br>
 
+# 📅 Week 4
+>  기간 : 2023.05.01 월 - 2023.05.05 금
+
+(팀 프로젝트 기간)
+
 <details>
 <summary> <h2> ✅ TIL[2023-04-24] </h2> </summary>
 
@@ -114,5 +119,16 @@
 2. 코테 스터디 
 - [[Prg] 피로도](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%ED%94%BC%EB%A1%9C%EB%8F%84.py)  
 - [[Prg] 두 큐 합 같게 만들기](https://github.com/HyeM207/Algorithm/blob/main/Deque%2C%20Priority%20Queue/%5BPrg%5D%20%EB%91%90%20%ED%81%90%20%ED%95%A9%20%EA%B0%99%EA%B2%8C%20%EB%A7%8C%EB%93%A4%EA%B8%B0.py)
+
+</details>
+
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-01] </h2> </summary>
+
+1. 데브코스 
+- 팀 프로젝트 주제 회의 진행 (주제 구체화 및 git-guidelines 작성)
+    - [Git Commit Message Conventions](https://github.com/HyeM207/TIL/blob/main/Git/Git%20Commit%20Message%20Conventions.md)
+    - [Git Commit Message Format Template](https://github.com/HyeM207/TIL/blob/main/Git/Git%20Commit%20Message%20Format%20Template.md)
 
 </details>
