@@ -131,4 +131,7 @@
     - [Git branch Rule](https://github.com/HyeM207/TIL/blob/main/Git/Git%20branch%20Rule.md)
     - [Git Commit Message Format Template](https://github.com/HyeM207/TIL/blob/main/Git/Git%20Commit%20Message%20Format%20Template.md)
 
+2. 코테 
+- [[Prg] 타겟 넘버](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%ED%83%80%EA%B2%9F%20%EB%84%98%EB%B2%84.py)
+- [[Prg] 게임 맵 최단거리](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%EA%B2%8C%EC%9E%84%20%EB%A7%B5%20%EC%B5%9C%EB%8B%A8%EA%B1%B0%EB%A6%AC.py)
 </details>
