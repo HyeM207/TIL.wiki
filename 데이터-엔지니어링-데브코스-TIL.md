@@ -135,3 +135,15 @@
 - [[Prg] 타겟 넘버](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%ED%83%80%EA%B2%9F%20%EB%84%98%EB%B2%84.py)
 - [[Prg] 게임 맵 최단거리](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%EA%B2%8C%EC%9E%84%20%EB%A7%B5%20%EC%B5%9C%EB%8B%A8%EA%B1%B0%EB%A6%AC.py)
 </details>
+
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-02] </h2> </summary>
+
+1. 데브코스 
+- 팀 프로젝트 : Models.py 작성 및 크롤링 스크립트 작성 
+    - https://github.com/DrugStore-devcourse/drugstore/pull/1
+    - https://github.com/DrugStore-devcourse/drugstore/pull/3
+    - [Django Model Field](https://github.com/HyeM207/TIL/blob/main/Django/Django%20Model%20Field.md)
+
+</details>
