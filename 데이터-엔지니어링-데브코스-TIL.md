@@ -154,7 +154,7 @@
 1. 데브코스 
 - 팀 프로젝트 : Models.py 작성 및 크롤링 스크립트 작성 
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
-    - 
+    - [[Django] 장고 Logging하기](https://hyem207.tistory.com/87)
 
 2. 코테 스터디
 - [[Prg] 주식가격](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EC%A3%BC%EC%8B%9D%EA%B0%80%EA%B2%A9.py)
