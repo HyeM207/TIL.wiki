@@ -152,7 +152,7 @@
 <summary> <h2> ✅ TIL[2023-05-03] </h2> </summary>
 
 1. 데브코스 
-- 팀 프로젝트 : Models.py 작성 및 크롤링 스크립트 작성 
+- 팀 프로젝트 : 크롤링하여 DB 저장 구현, Django 테스트코드와 Logging 이용
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
     - [[Django] 장고 Logging하기](https://hyem207.tistory.com/87)
 
