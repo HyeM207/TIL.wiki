@@ -147,3 +147,17 @@
     - [Django Model Field](https://github.com/HyeM207/TIL/blob/main/Django/Django%20Model%20Field.md)
 
 </details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-03] </h2> </summary>
+
+1. 데브코스 
+- 팀 프로젝트 : Models.py 작성 및 크롤링 스크립트 작성 
+    - https://github.com/DrugStore-devcourse/drugstore/pull/6
+    - 
+
+2. 코테 스터디
+- [[Prg] 주식가격](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EC%A3%BC%EC%8B%9D%EA%B0%80%EA%B2%A9.py)
+- [[Prg] 다리를 지나는 트럭](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EB%8B%A4%EB%A6%AC%EB%A5%BC%20%EC%A7%80%EB%82%98%EB%8A%94%20%ED%8A%B8%EB%9F%AD.py)
+
+</details>
