@@ -152,7 +152,7 @@
 <summary> <h2> ✅ TIL[2023-05-03] </h2> </summary>
 
 1. 데브코스 
-- 팀 프로젝트 : 크롤링하여 DB 저장 구현, Django 테스트코드와 Logging 이용
+- 팀 프로젝트 : 크롤링하여 DB 저장 구현(Article모델), Django 테스트코드와 Logging 이용
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
     - [[Django] 장고 Logging하기](https://hyem207.tistory.com/87)
     - [[Django] Test 코드 작성하고 실행하기](https://hyem207.tistory.com/88)
@@ -168,7 +168,7 @@
 <summary> <h2> ✅ TIL[2023-05-04] </h2> </summary>
 
 1. 데브코스 
-- 팀 프로젝트 : 크롤링 후 모델에 적재 및 크롤링 추가 구현
+- 팀 프로젝트 : Konlpy를 이용해 단어 분리 후 Word 모델에 적재 및 크롤링 추가 구현
     - https://github.com/DrugStore-devcourse/drugstore/pull/13
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
     - PEP 8 스타일 (작성 예정)
