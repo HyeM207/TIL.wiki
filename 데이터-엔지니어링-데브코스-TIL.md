@@ -162,3 +162,18 @@
 - [[Prg] 다리를 지나는 트럭](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EB%8B%A4%EB%A6%AC%EB%A5%BC%20%EC%A7%80%EB%82%98%EB%8A%94%20%ED%8A%B8%EB%9F%AD.py)
 
 </details>
+
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-04] </h2> </summary>
+
+1. 데브코스 
+- 팀 프로젝트 : 크롤링 후 모델에 적재 및 크롤링 추가 구현
+    - https://github.com/DrugStore-devcourse/drugstore/pull/13
+    - https://github.com/DrugStore-devcourse/drugstore/pull/6
+    - PEP 8 스타일 (작성 예정)
+2. 코테 스터디
+- [[Prg] 튜플](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%ED%8A%9C%ED%94%8C.py)
+- [[Prg] 둘만의 암호](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EC%95%94%ED%98%B8.py)
+
+</details>
