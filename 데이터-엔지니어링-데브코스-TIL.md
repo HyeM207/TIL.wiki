@@ -171,7 +171,8 @@
 - 팀 프로젝트 : Konlpy를 이용해 단어 분리 후 Word 모델에 적재 및 크롤링 추가 구현
     - https://github.com/DrugStore-devcourse/drugstore/pull/13
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
-    - PEP 8 스타일 (작성 예정)
+    - [PEP 8 – Style Guide for Python Code.md](https://github.com/HyeM207/TIL/blob/main/Python/PEP%208%20%E2%80%93%20Style%20Guide%20for%20Python%20Code.md)
+
 2. 코테 스터디
 - [[Prg] 튜플](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%ED%8A%9C%ED%94%8C.py)
 - [[Prg] 둘만의 암호](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EC%95%94%ED%98%B8.py)
