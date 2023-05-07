@@ -58,7 +58,9 @@
 # 📅 Week 4
 >  기간 : 2023.05.01 월 - 2023.05.05 금
 
-(팀 프로젝트 기간)
+팀 프로젝트 기간  
+[마약 기사 크롤링과 데이터 시각화 프로젝트](https://github.com/DrugStore-devcourse)
+- 담당 :  데이터 ETL 개발 - 다음의 뉴스탭에서 특정 언론사 3개의 전일자 기사를 크롤링을 통해 수집 및 적재 
 
 <details>
 <summary> <h2> ✅ TIL[2023-04-24] </h2> </summary>
@@ -176,5 +178,14 @@
 2. 코테 스터디
 - [[Prg] 튜플](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%ED%8A%9C%ED%94%8C.py)
 - [[Prg] 둘만의 암호](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EC%95%94%ED%98%B8.py)
+
+</details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-05] </h2> </summary>
+
+1. 데브코스 
+- 팀 프로젝트 : 크롤링 기능 모두 구현 및 테스트 코드 작성하여 coverage 70% 이상 충족
+    - https://github.com/DrugStore-devcourse/drugstore/pull/28
 
 </details>
