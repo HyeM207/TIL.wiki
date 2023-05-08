@@ -189,3 +189,14 @@
     - https://github.com/DrugStore-devcourse/drugstore/pull/28
 
 </details>
+
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-08] </h2> </summary>
+
+1. 데브코스 
+- [관계형 데이터베이스](https://github.com/HyeM207/TIL/blob/main/Database/%EA%B4%80%EA%B3%84%ED%98%95%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4.md)
+- [AWS Redshift](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20Redshift.md)
+- [Cloud 정의 및 장점](https://github.com/HyeM207/TIL/blob/main/Cloud/Cloud%20%EC%A0%95%EC%9D%98%20%EB%B0%8F%20%EC%9E%A5%EC%A0%90.md)
+
+</details>
