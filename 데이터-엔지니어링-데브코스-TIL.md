@@ -206,7 +206,7 @@
 
 1. 데브코스 
 - [SQL DDL, DML](https://github.com/HyeM207/TIL/blob/main/Database/SQL%20DDL%2C%20DML.md)
-- 
+- (작성 중...)
 
 2. 코테 스터디
 - [[Prg] 방문길이](https://github.com/HyeM207/Algorithm/blob/main/Graph/%5BPrg%5D%20%EB%B0%A9%EB%AC%B8%EA%B8%B8%EC%9D%B4.py)
