@@ -218,7 +218,7 @@
 1. 데브코스 및 추가학습
 - [관계형 데이터베이스 SQL 실습](https://github.com/HyeM207/TIL/blob/main/Database/%EA%B4%80%EA%B3%84%ED%98%95%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%20SQL%20%EC%8B%A4%EC%8A%B5.md)
 - [Colab으로 AWS S3 연결하여 Spark 작업하기](https://hyem207.tistory.com/89)
-
+- [[AWS S3 오류] Forbidden (Service: Amazon S3; Status Code: 403; Error Code: 403 Forbidden;](https://hyem207.tistory.com/90)
 2. 코테 스터디
 - [[Prg] 프렌즈4블록](https://github.com/HyeM207/Algorithm/blob/main/Implementation/%5BPrg%5D%20%ED%94%84%EB%A0%8C%EC%A6%884%EB%B8%94%EB%A1%9D.py)
 </details>
