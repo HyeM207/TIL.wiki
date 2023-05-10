@@ -157,7 +157,7 @@
 - 팀 프로젝트 : 크롤링하여 DB 저장 구현(Article모델), Django 테스트코드와 Logging 이용
     - https://github.com/DrugStore-devcourse/drugstore/pull/6
     - [[Django] 장고 Logging하기](https://hyem207.tistory.com/87)
-    - [[Django] Test 코드 작성하고 실행하기](https://hyem207.tistory.com/88)
+    - [[Django] Test 코드 작성하고 실행하기 with Coverage](https://hyem207.tistory.com/88)
 
 2. 코테 스터디
 - [[Prg] 주식가격](https://github.com/HyeM207/Algorithm/blob/main/Stack%2C%20Queue/%5BPrg%5D%20%EC%A3%BC%EC%8B%9D%EA%B0%80%EA%B2%A9.py)
