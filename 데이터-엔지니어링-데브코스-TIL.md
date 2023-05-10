@@ -215,7 +215,7 @@
 <details>
 <summary> <h2> ✅ TIL[2023-05-10] </h2> </summary>
 
-1. 데브코스 
+1. 데브코스 및 추가학습
 - [관계형 데이터베이스 SQL 실습](https://github.com/HyeM207/TIL/blob/main/Database/%EA%B4%80%EA%B3%84%ED%98%95%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%20SQL%20%EC%8B%A4%EC%8A%B5.md)
 - [Colab으로 AWS S3 연결하여 Spark 작업하기](https://hyem207.tistory.com/89)
 
