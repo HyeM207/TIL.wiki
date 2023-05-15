@@ -242,6 +242,10 @@
 <summary> <h2> ✅ TIL[2023-05-15] </h2> </summary>
 
 1. 데브코스
-- 
+- [클라우드 컴퓨팅 유형 및 배포모델](https://github.com/HyeM207/TIL/blob/main/Cloud/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%BB%B4%ED%93%A8%ED%8C%85%20%EC%9C%A0%ED%98%95%20%EB%B0%8F%20%EB%B0%B0%ED%8F%AC%EB%AA%A8%EB%8D%B8.md)
+- Elasticbeanstalk 정리 중 
+
+2. 추가 학습 
+- ec2 정리 중 
 
 </details>
