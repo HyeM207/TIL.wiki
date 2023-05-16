@@ -251,6 +251,7 @@
 <details>
 <summary> <h2> ✅ TIL[2023-05-16] </h2> </summary>
 
-1. 데브코스 및 추가학습 
-- Route53
+1. 데브코스
+- [AWS Route 53](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20Route%2053.md)
+
 </details>
