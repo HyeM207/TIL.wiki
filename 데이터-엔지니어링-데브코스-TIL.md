@@ -274,7 +274,7 @@
 <summary> <h2> ✅ TIL[2023-05-18] </h2> </summary>
 
 1. 데브코스
-- [Notion-AWS 이용한 간단한 프로젝트](https://hyemin-kim.notion.site/Front-0c47368aa8b243559e75c1077550f280)
+- [Notion-AWS 이용한 간단한 프로젝트](https://hyemin-kim.notion.site/aws-f62f3cda21264f88aa8302098a4f1a4b)
     - 이후 블로그화 작업 필요
 
 2. 코테스터디 
