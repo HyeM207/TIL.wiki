@@ -269,3 +269,16 @@
 - 추가 예정
 
 </details>
+
+<details>
+<summary> <h2> ✅ TIL[2023-05-18] </h2> </summary>
+
+1. 데브코스
+- [Notion-AWS 이용한 간단한 프로젝트](https://hyemin-kim.notion.site/Front-0c47368aa8b243559e75c1077550f280)
+    - 이후 블로그화 작업 필요
+
+2. 코테스터디 
+- [[Prg] 이진 변환 반복하기](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EC%9D%B4%EC%A7%84%20%EB%B3%80%ED%99%98%20%EB%B0%98%EB%B3%B5%ED%95%98%EA%B8%B0.py)
+- [[Prg] 귤 고르기](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%EA%B7%A4%20%EA%B3%A0%EB%A5%B4%EA%B8%B0.py)
+
+</details>
