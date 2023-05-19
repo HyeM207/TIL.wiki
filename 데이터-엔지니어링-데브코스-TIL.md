@@ -282,3 +282,15 @@
 - [[Prg] 귤 고르기](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%EA%B7%A4%20%EA%B3%A0%EB%A5%B4%EA%B8%B0.py)
 
 </details>
+
+<summary> <h2> ✅ TIL[2023-05-19] </h2> </summary>
+
+1. 데브코스
+- [1차 프로젝트 추가 개발_예외 케이스 추가](https://github.com/DrugStore-devcourse/drugstore/pull/63)
+- [AWS 실습 정리중...]()
+
+2. 코테스터디 
+- [[Prg] 오픈채팅방](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EC%98%A4%ED%94%88%EC%B1%84%ED%8C%85%EB%B0%A9.py)
+- [[Prg] 미로탈출]()
+
+</details>
