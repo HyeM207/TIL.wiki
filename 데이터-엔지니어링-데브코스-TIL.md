@@ -287,11 +287,19 @@
 
 1. 데브코스
 - [1차 프로젝트 추가 개발_예외 케이스 추가](https://github.com/DrugStore-devcourse/drugstore/pull/63)
-- [AWS 실습 정리중...]
-
 
 2. 코테스터디 
 - [[Prg] 오픈채팅방](https://github.com/HyeM207/Algorithm/blob/main/String%20Manipulation/%5BPrg%5D%20%EC%98%A4%ED%94%88%EC%B1%84%ED%8C%85%EB%B0%A9.py)
 - [[Prg] 미로탈출]
+
+</details>
+
+<summary> <h2> ✅ TIL[2023-05-22] </h2> </summary>
+
+1. 데브코스
+- 특강
+    - [[데브코스] 데이터 업무 용어와 개인정보 관련 특강.md](https://github.com/HyeM207/TIL/blob/main/Seminar/%5B%EB%8D%B0%EB%B8%8C%EC%BD%94%EC%8A%A4%5D%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%97%85%EB%AC%B4%20%EC%9A%A9%EC%96%B4%EC%99%80%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EA%B4%80%EB%A0%A8%20%ED%8A%B9%EA%B0%95.md)
+- 강의
+    - (정리중)
 
 </details>
