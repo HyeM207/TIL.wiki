@@ -302,5 +302,6 @@
 - 강의
     - [데이터 웨어하우스의 종류](https://github.com/HyeM207/TIL/blob/main/Data%20Warehouse/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%9B%A8%EC%96%B4%ED%95%98%EC%9A%B0%EC%8A%A4%EC%9D%98%20%EC%A2%85%EB%A5%98.md)
     - [데이터 팀과 데이터 엔지니어](https://github.com/HyeM207/TIL/blob/main/Data%20Warehouse/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%8C%80%EA%B3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4.md)
+    - [데이터레이크와 ELT,ETL](https://github.com/HyeM207/TIL/blob/main/Data%20Warehouse/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%81%AC%EC%99%80%20ELT%2CETL.md)
 
 </details>
