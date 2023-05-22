@@ -266,7 +266,6 @@
 1. 데브코스
 - [AWS IAM](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20IAM.md)
 - [AWS S3](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20S3.md)
-- 추가 예정
 
 </details>
 
