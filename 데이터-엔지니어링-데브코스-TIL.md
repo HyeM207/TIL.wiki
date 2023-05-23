@@ -308,7 +308,7 @@
 
 1. 데브코스
 - [AWS Redshift 이론 내용 추가](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20Redshift.md)
-- 실습 
+- [Redshift_Serverless_실습_Day2](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/Hands-on/Redshift_Serverless_%EC%8B%A4%EC%8A%B5_Day2.ipynb)
 2. 코테 스터디
 - [[Prg] [1차] 캐시](https://github.com/HyeM207/Algorithm/blob/main/Deque%2C%20Priority%20Queue/%5BPrg%5D%20%5B1%EC%B0%A8%5D%20%EC%BA%90%EC%8B%9C.py)
 - [[Prg] 할인행사](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%ED%95%A0%EC%9D%B8%ED%96%89%EC%82%AC.py)
