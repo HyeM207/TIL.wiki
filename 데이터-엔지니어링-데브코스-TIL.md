@@ -304,3 +304,13 @@
     - [데이터레이크와 ELT,ETL](https://github.com/HyeM207/TIL/blob/main/Data%20Warehouse/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%81%AC%EC%99%80%20ELT%2CETL.md)
 
 </details>
+<summary> <h2> ✅ TIL[2023-05-23] </h2> </summary>
+
+1. 데브코스
+- [AWS Redshift 이론 내용 추가](https://github.com/HyeM207/TIL/blob/main/Cloud/AWS/AWS%20Redshift.md)
+- 실습 
+2. 코테 스터디
+- [[Prg] [1차] 캐시](https://github.com/HyeM207/Algorithm/blob/main/Deque%2C%20Priority%20Queue/%5BPrg%5D%20%5B1%EC%B0%A8%5D%20%EC%BA%90%EC%8B%9C.py)
+- [[Prg] 할인행사](https://github.com/HyeM207/Algorithm/blob/main/Hash%20Table/%5BPrg%5D%20%ED%95%A0%EC%9D%B8%ED%96%89%EC%82%AC.py)
+
+</details>
